@@ -163,7 +163,7 @@ read rules.
 
 ## CI
 
-Rust CI — `cargo fmt --check` + `cargo clippy -- -D warnings` + `cargo test`.
+Rust CI — `cargo fmt --check` + `cargo clippy -- -D warnings` + `cargo test` + `cargo deny check advisories licenses` (`deny.toml`).
 
 ## Known Issues
 

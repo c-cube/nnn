@@ -19,3 +19,13 @@ jobs:
         run: cargo clippy -- -D warnings
       - name: Test
         run: cargo test
+
+  deny:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-deny
+      - name: Advisories and licenses
+        run: cargo deny check advisories licenses
